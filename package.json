@@ -1,7 +1,7 @@
 {
-  "name": "@verbpatch/headless-virtualization",
+  "name": "@verbpatch/virtualization",
   "version": "1.0.0",
-  "description": "A lightweight list virtualization engine for headless UI components",
+  "description": "A lightweight list virtualization engine for UI components",
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
